@@ -1,0 +1,8 @@
+{
+  "name": "HealthConnect Mobile",
+  "description": "A modern, intuitive doctor appointment and health management app featuring appointment scheduling, lab result tracking, and AI-powered health assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
